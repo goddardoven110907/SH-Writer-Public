@@ -1,0 +1,131 @@
+{
+  "scenes": [
+    {
+      "id": "park",
+      "name": "公园放风筝",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#cfeeff\"/><circle cx=\"342\" cy=\"48\" r=\"24\" fill=\"#ffd93d\"/><circle cx=\"342\" cy=\"48\" r=\"16\" fill=\"#ffe98a\"/><ellipse cx=\"80\" cy=\"52\" rx=\"26\" ry=\"12\" fill=\"#fff\"/><ellipse cx=\"102\" cy=\"58\" rx=\"18\" ry=\"9\" fill=\"#fff\"/><ellipse cx=\"220\" cy=\"38\" rx=\"22\" ry=\"10\" fill=\"#fff\"/><ellipse cx=\"0\" cy=\"235\" rx=\"150\" ry=\"46\" fill=\"#9adb87\"/><ellipse cx=\"400\" cy=\"238\" rx=\"160\" ry=\"50\" fill=\"#9adb87\"/><rect y=\"232\" width=\"400\" height=\"68\" fill=\"#8fd07c\"/><rect x=\"40\" y=\"150\" width=\"16\" height=\"62\" rx=\"4\" fill=\"#a0714f\"/><circle cx=\"48\" cy=\"138\" r=\"27\" fill=\"#58a84d\"/><circle cx=\"28\" cy=\"154\" r=\"19\" fill=\"#63b356\"/><circle cx=\"68\" cy=\"154\" r=\"19\" fill=\"#63b356\"/><polygon points=\"300,52 326,82 300,112 274,82\" fill=\"#ff6b6b\" stroke=\"#d04848\" stroke-width=\"2\"/><line x1=\"300\" y1=\"52\" x2=\"300\" y2=\"112\" stroke=\"#d04848\" stroke-width=\"1.5\"/><line x1=\"274\" y1=\"82\" x2=\"326\" y2=\"82\" stroke=\"#d04848\" stroke-width=\"1.5\"/><path d=\"M300,112 q-8,14 2,26 q10,12 0,26\" fill=\"none\" stroke=\"#d04848\" stroke-width=\"2\"/><circle cx=\"298\" cy=\"126\" r=\"4\" fill=\"#ffd93d\"/><circle cx=\"302\" cy=\"150\" r=\"4\" fill=\"#6bb8ff\"/><path d=\"M298,106 Q250,160 208,184\" fill=\"none\" stroke=\"#888\" stroke-width=\"1.5\"/><circle cx=\"194\" cy=\"162\" r=\"14\" fill=\"#ffd9b3\"/><path d=\"M180,158 a14,14 0 0 1 28,0 l0,4 -28,0 z\" fill=\"#4a3b2a\"/><circle cx=\"189\" cy=\"163\" r=\"1.8\" fill=\"#333\"/><circle cx=\"199\" cy=\"163\" r=\"1.8\" fill=\"#333\"/><path d=\"M189,169 q5,4 10,0\" stroke=\"#c26\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"194,176 178,214 210,214\" fill=\"#ff8fa3\"/><line x1=\"192\" y1=\"186\" x2=\"208\" y2=\"180\" stroke=\"#ffd9b3\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"186\" x2=\"186\" y2=\"202\" stroke=\"#ffd9b3\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"214\" x2=\"186\" y2=\"230\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"214\" x2=\"205\" y2=\"230\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"248\" cy=\"222\" rx=\"16\" ry=\"9\" fill=\"#d9a066\"/><circle cx=\"233\" cy=\"214\" r=\"8\" fill=\"#d9a066\"/><circle cx=\"231\" cy=\"212\" r=\"3.4\" fill=\"#8a6242\"/><path d=\"M264,216 q8,-6 10,2\" stroke=\"#d9a066\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"60\" cy=\"256\" r=\"4\" fill=\"#ff8fa3\"/><circle cx=\"320\" cy=\"262\" r=\"4\" fill=\"#ffd93d\"/><circle cx=\"130\" cy=\"270\" r=\"4\" fill=\"#fff\"/><rect x=\"120\" y=\"240\" width=\"14\" height=\"3\" fill=\"#4caf50\"/><rect x=\"306\" y=\"246\" width=\"14\" height=\"3\" fill=\"#4caf50\"/></svg>",
+      "hints": {
+        "time": ["星期天早上", "中午", "傍晚"],
+        "place": ["公园的草地上", "山坡上"],
+        "people": ["小红", "我和妹妹", "小朋友们"],
+        "event": ["放风筝", "追着风筝跑"],
+        "cause": ["今天风很大，正好放风筝", "小红自己做了一个风筝"]
+      }
+    },
+    {
+      "id": "classroom",
+      "name": "教室大扫除",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" fill=\"#fdf6e3\"/><rect y=\"228\" width=\"400\" height=\"72\" fill=\"#e6d2b3\"/><rect x=\"56\" y=\"48\" width=\"188\" height=\"84\" rx=\"4\" fill=\"#3d7a5a\" stroke=\"#8a6d3b\" stroke-width=\"5\"/><g fill=\"#fff\" opacity=\"0.9\"><rect x=\"76\" y=\"64\" width=\"18\" height=\"4\" rx=\"2\"/><rect x=\"102\" y=\"64\" width=\"26\" height=\"4\" rx=\"2\"/><rect x=\"136\" y=\"64\" width=\"14\" height=\"4\" rx=\"2\"/><rect x=\"76\" y=\"82\" width=\"30\" height=\"4\" rx=\"2\"/><rect x=\"114\" y=\"82\" width=\"20\" height=\"4\" rx=\"2\"/><rect x=\"76\" y=\"100\" width=\"40\" height=\"4\" rx=\"2\"/></g><rect x=\"190\" y=\"112\" width=\"26\" height=\"8\" rx=\"2\" fill=\"#c9a86a\"/><rect x=\"288\" y=\"44\" width=\"84\" height=\"88\" fill=\"#bfe3f2\" stroke=\"#fff\" stroke-width=\"6\"/><line x1=\"330\" y1=\"44\" x2=\"330\" y2=\"132\" stroke=\"#fff\" stroke-width=\"5\"/><line x1=\"288\" y1=\"88\" x2=\"372\" y2=\"88\" stroke=\"#fff\" stroke-width=\"5\"/><circle cx=\"356\" cy=\"66\" r=\"14\" fill=\"#ffd93d\"/><rect x=\"86\" y=\"186\" width=\"88\" height=\"10\" rx=\"3\" fill=\"#b98b5a\"/><line x1=\"92\" y1=\"196\" x2=\"92\" y2=\"228\" stroke=\"#8a6242\" stroke-width=\"6\"/><line x1=\"168\" y1=\"196\" x2=\"168\" y2=\"228\" stroke=\"#8a6242\" stroke-width=\"6\"/><rect x=\"216\" y=\"186\" width=\"88\" height=\"10\" rx=\"3\" fill=\"#b98b5a\"/><line x1=\"222\" y1=\"196\" x2=\"222\" y2=\"228\" stroke=\"#8a6242\" stroke-width=\"6\"/><line x1=\"298\" y1=\"196\" x2=\"298\" y2=\"228\" stroke=\"#8a6242\" stroke-width=\"6\"/><circle cx=\"122\" cy=\"156\" r=\"12\" fill=\"#ffd9b3\"/><path d=\"M110,153 a12,12 0 0 1 24,0 l0,3 -24,0 z\" fill=\"#333\"/><circle cx=\"118\" cy=\"157\" r=\"1.6\" fill=\"#333\"/><circle cx=\"127\" cy=\"157\" r=\"1.6\" fill=\"#333\"/><path d=\"M118,163 q4,3 8,0\" stroke=\"#c26\" stroke-width=\"1.4\" fill=\"none\"/><rect x=\"112\" y=\"168\" width=\"20\" height=\"24\" rx=\"6\" fill=\"#6bb8ff\"/><line x1=\"118\" y1=\"176\" x2=\"140\" y2=\"188\" stroke=\"#ffd9b3\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"138\" y=\"184\" width=\"16\" height=\"7\" rx=\"2\" fill=\"#ffd93d\" transform=\"rotate(-8 146 187)\"/><circle cx=\"252\" cy=\"150\" r=\"12\" fill=\"#ffd9b3\"/><path d=\"M240,147 a12,12 0 0 1 24,0 l0,3 -24,0 z\" fill=\"#5a4632\"/><circle cx=\"248\" cy=\"151\" r=\"1.6\" fill=\"#333\"/><circle cx=\"257\" cy=\"151\" r=\"1.6\" fill=\"#333\"/><path d=\"M248,157 q4,3 8,0\" stroke=\"#c26\" stroke-width=\"1.4\" fill=\"none\"/><rect x=\"242\" y=\"162\" width=\"20\" height=\"24\" rx=\"6\" fill=\"#ffd93d\"/><line x1=\"258\" y1=\"170\" x2=\"278\" y2=\"158\" stroke=\"#ffd9b3\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"276\" y1=\"156\" x2=\"300\" y2=\"228\" stroke=\"#a0714f\" stroke-width=\"5\"/><polygon points=\"292,224 310,232 306,214\" fill=\"#e0c27f\"/><path d=\"M186,214 l30,0 -4,14 -22,0 z\" fill=\"#9ecfff\" stroke=\"#7aa8d0\" stroke-width=\"2\"/><path d=\"M186,214 q15,-12 30,0\" fill=\"none\" stroke=\"#7aa8d0\" stroke-width=\"2\"/></svg>",
+      "hints": {
+        "time": ["下午放学后", "大扫除的时候", "星期五下午"],
+        "place": ["教室里", "我们班的教室"],
+        "people": ["同学们", "我和小明", "值日的同学"],
+        "event": ["大扫除", "擦桌子、扫地"],
+        "cause": ["教室脏了，老师说要大扫除", "明天有客人来参观"]
+      }
+    },
+    {
+      "id": "playground",
+      "name": "操场踢球",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#cdefff'/><circle cx='346' cy='46' r='22' fill='#ffd93d'/><rect y='205' width='400' height='95' fill='#8fd07c'/><rect x='20' y='196' width='70' height='56' fill='#fff' stroke='#ddd' stroke-width='3'/><rect x='30' y='208' width='50' height='12' fill='none' stroke='#ddd' stroke-width='1'/><rect x='30' y='232' width='50' height='12' fill='none' stroke='#ddd' stroke-width='1'/><circle cx='222' cy='252' r='10' fill='#fff' stroke='#333' stroke-width='2'/><polygon points='222,246 228,252 222,258 216,252' fill='#333'/><circle cx='150' cy='170' r='13' fill='#ffd9b3'/><path d='M137,167 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#333'/><rect x='140' y='184' width='20' height='26' rx='6' fill='#ff8f6b'/><line x1='158' y1='192' x2='178' y2='204' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><line x1='156' y1='210' x2='172' y2='228' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='146' y1='210' x2='132' y2='232' stroke='#333' stroke-width='4' stroke-linecap='round'/><circle cx='250' cy='178' r='13' fill='#ffd9b3'/><path d='M237,175 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#5a4632'/><rect x='240' y='192' width='20' height='26' rx='6' fill='#6bb8ff'/><line x1='242' y1='200' x2='220' y2='212' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><line x1='250' y1='218' x2='238' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='258' y1='218' x2='272' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/></svg>",
+      "hints": {
+        "time": ["星期天下午","放学以后","体育课上"],
+        "place": ["学校的操场上","球门前面"],
+        "people": ["我和小明","红队的小朋友们","体育老师"],
+        "event": ["踢足球","小明一脚把球踢进了球门"],
+        "cause": ["我们约好下午去踢球","体育课自由活动，大家想踢球"]
+      }
+    },
+    {
+      "id": "dumpling",
+      "name": "厨房包饺子",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#fff2dd'/><rect y='220' width='400' height='80' fill='#e8c9a0'/><rect x='40' y='160' width='320' height='18' rx='4' fill='#c58b5a'/><rect x='60' y='178' width='12' height='60' fill='#a0714f'/><rect x='328' y='178' width='12' height='60' fill='#a0714f'/><ellipse cx='130' cy='148' rx='46' ry='18' fill='#fff' stroke='#ddd' stroke-width='2'/><ellipse cx='130' cy='144' rx='34' ry='11' fill='#ffe0b2'/><g fill='#fff' stroke='#ddd' stroke-width='2'><ellipse cx='210' cy='150' rx='16' ry='9'/><ellipse cx='250' cy='146' rx='16' ry='9'/><ellipse cx='288' cy='152' rx='16' ry='9'/></g><circle cx='90' cy='96' r='16' fill='#ffd9b3'/><path d='M74,94 a16,16 0 0 1 32,0 l0,4 -32,0 z' fill='#4a3b2a'/><circle cx='84' cy='98' r='1.8' fill='#333'/><circle cx='96' cy='98' r='1.8' fill='#333'/><path d='M84,105 q6,5 12,0' stroke='#c26' stroke-width='1.8' fill='none'/><rect x='74' y='114' width='32' height='34' rx='8' fill='#ff8f6b'/><line x1='102' y1='124' x2='138' y2='138' stroke='#ffd9b3' stroke-width='6' stroke-linecap='round'/><circle cx='290' cy='86' r='14' fill='#ffd9b3'/><path d='M276,84 a14,14 0 0 1 28,0 l0,3 -28,0 z' fill='#333'/><rect x='276' y='102' width='28' height='38' rx='8' fill='#6bb8ff'/><line x1='276' y1='116' x2='254' y2='140' stroke='#ffd9b3' stroke-width='6' stroke-linecap='round'/></svg>",
+      "hints": {
+        "time": ["星期六中午","快过年的时候","傍晚"],
+        "place": ["家里的厨房","餐桌旁"],
+        "people": ["我和妈妈","奶奶和我","全家人"],
+        "event": ["包饺子","我学着捏饺子皮"],
+        "cause": ["过年了，全家要包饺子","我想帮妈妈一起做晚饭"]
+      }
+    },
+    {
+      "id": "rain",
+      "name": "雨中共伞",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#c9d8e8'/><g stroke='#8fb0d0' stroke-width='2' stroke-linecap='round'><line x1='40' y1='20' x2='30' y2='60'/><line x1='100' y1='10' x2='90' y2='50'/><line x1='160' y1='30' x2='150' y2='70'/><line x1='220' y1='12' x2='210' y2='52'/><line x1='280' y1='26' x2='270' y2='66'/><line x1='340' y1='16' x2='330' y2='56'/><line x1='70' y1='120' x2='60' y2='160'/><line x1='190' y1='130' x2='180' y2='170'/><line x1='310' y1='120' x2='300' y2='160'/></g><rect y='215' width='400' height='85' fill='#9fb7cb'/><ellipse cx='140' cy='260' rx='60' ry='10' fill='#b8cadb'/><ellipse cx='310' cy='270' rx='46' ry='8' fill='#b8cadb'/><path d='M120,120 a85,55 0 0 1 170,0 z' fill='#ff8f6b' stroke='#d96b48' stroke-width='3'/><line x1='205' y1='120' x2='205' y2='190' stroke='#8a5a3a' stroke-width='4'/><path d='M205,190 q0,14 -14,14' fill='none' stroke='#8a5a3a' stroke-width='4'/><circle cx='180' cy='168' r='13' fill='#ffd9b3'/><path d='M167,165 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#4a3b2a'/><rect x='170' y='182' width='20' height='30' rx='6' fill='#ffd93d'/><circle cx='228' cy='176' r='11' fill='#ffd9b3'/><path d='M217,174 a11,11 0 0 1 22,0 l0,2 -22,0 z' fill='#333'/><rect x='218' y='188' width='20' height='26' rx='6' fill='#6bb8ff'/><line x1='180' y1='212' x2='176' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='190' y1='212' x2='194' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='228' y1='214' x2='226' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='236' y1='214' x2='240' y2='238' stroke='#333' stroke-width='4' stroke-linecap='round'/></svg>",
+      "hints": {
+        "time": ["放学的时候","下午突然下雨时"],
+        "place": ["放学的路上","学校门口"],
+        "people": ["我和同桌","妈妈和我","一位老奶奶"],
+        "event": ["我们俩共用一把伞","我把伞往同学那边斜了斜"],
+        "cause": ["突然下起了大雨，同学没带伞","我的伞小，只够遮住两个人"]
+      }
+    },
+    {
+      "id": "bus",
+      "name": "公交让座",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#eaf4ff'/><rect x='30' y='30' width='150' height='90' rx='8' fill='#bfe3f2' stroke='#fff' stroke-width='5'/><rect x='220' y='30' width='150' height='90' rx='8' fill='#bfe3f2' stroke='#fff' stroke-width='5'/><line x1='105' y1='30' x2='105' y2='120' stroke='#fff' stroke-width='4'/><line x1='295' y1='30' x2='295' y2='120' stroke='#fff' stroke-width='4'/><rect y='225' width='400' height='75' fill='#d8d2c8'/><rect x='40' y='160' width='80' height='16' rx='4' fill='#8a6242'/><rect x='50' y='176' width='10' height='54' fill='#6b4a2f'/><rect x='100' y='176' width='10' height='54' fill='#6b4a2f'/><rect x='240' y='160' width='80' height='16' rx='4' fill='#8a6242'/><rect x='250' y='176' width='10' height='54' fill='#6b4a2f'/><rect x='300' y='176' width='10' height='54' fill='#6b4a2f'/><circle cx='80' cy='120' r='13' fill='#ffd9b3'/><path d='M67,118 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#999'/><rect x='70' y='134' width='20' height='28' rx='6' fill='#9e86c8'/><circle cx='170' cy='150' r='12' fill='#ffd9b3'/><path d='M158,148 a12,12 0 0 1 24,0 l0,3 -24,0 z' fill='#333'/><rect x='160' y='164' width='20' height='26' rx='6' fill='#ffd93d'/><line x1='180' y1='170' x2='196' y2='156' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><line x1='166' y1='190' x2='164' y2='214' stroke='#333' stroke-width='4' stroke-linecap='round'/><line x1='174' y1='190' x2='176' y2='214' stroke='#333' stroke-width='4' stroke-linecap='round'/><circle cx='285' cy='126' r='12' fill='#ffd9b3'/><path d='M273,124 a12,12 0 0 1 24,0 l0,3 -24,0 z' fill='#bbb'/><rect x='275' y='140' width='20' height='26' rx='6' fill='#7fb5e0'/><line x1='275' y1='146' x2='255' y2='154' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><path d='M244,152 l14,2' stroke='#8a6242' stroke-width='3'/></svg>",
+      "hints": {
+        "time": ["星期六上午","放学坐公交时","去外婆家路上"],
+        "place": ["公交车上","拥挤的车厢里"],
+        "people": ["我和妈妈","一位老奶奶","一位抱小孩的阿姨"],
+        "event": ["我站起来给老奶奶让座","老奶奶笑着夸我"],
+        "cause": ["车上人很多，老奶奶没有座位","妈妈说要给需要的人让座"]
+      }
+    },
+    {
+      "id": "bike",
+      "name": "帮爷爷修车",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#fdf0d5'/><rect y='215' width='400' height='85' fill='#d9c6a5'/><rect x='20' y='60' width='110' height='110' rx='6' fill='#f6d7b0' stroke='#c9a06a' stroke-width='4'/><rect x='34' y='76' width='38' height='38' fill='#bfe3f2' stroke='#fff' stroke-width='3'/><rect x='80' y='76' width='38' height='38' fill='#bfe3f2' stroke='#fff' stroke-width='3'/><circle cx='190' cy='208' r='32' fill='none' stroke='#333' stroke-width='6'/><circle cx='190' cy='208' r='24' fill='none' stroke='#bbb' stroke-width='2'/><circle cx='320' cy='208' r='32' fill='none' stroke='#333' stroke-width='6'/><circle cx='320' cy='208' r='24' fill='none' stroke='#bbb' stroke-width='2'/><line x1='190' y1='208' x2='245' y2='158' stroke='#e05a5a' stroke-width='5'/><line x1='320' y1='208' x2='260' y2='150' stroke='#e05a5a' stroke-width='5'/><line x1='245' y1='158' x2='260' y2='150' stroke='#e05a5a' stroke-width='5'/><line x1='245' y1='158' x2='232' y2='205' stroke='#e05a5a' stroke-width='5'/><circle cx='245' cy='158' r='8' fill='#666'/><line x1='260' y1='150' x2='270' y2='132' stroke='#333' stroke-width='4'/><line x1='250' y1='130' x2='290' y2='126' stroke='#333' stroke-width='4'/><circle cx='130' cy='150' r='12' fill='#ffd9b3'/><path d='M118,148 a12,12 0 0 1 24,0 l0,3 -24,0 z' fill='#ddd'/><rect x='120' y='164' width='20' height='26' rx='6' fill='#9e86c8'/><line x1='140' y1='170' x2='158' y2='184' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><circle cx='370' cy='126' r='12' fill='#ffd9b3'/><path d='M358,124 a12,12 0 0 1 24,0 l0,3 -24,0 z' fill='#ccc'/><rect x='360' y='140' width='20' height='28' rx='6' fill='#7fb5e0'/></svg>",
+      "hints": {
+        "time": ["星期天下午","爷爷午睡起来后"],
+        "place": ["院子里","家门口"],
+        "people": ["我和爷爷","爸爸和我"],
+        "event": ["爷爷的自行车坏了，我帮他递工具","我们一起把车链子装好"],
+        "cause": ["爷爷的车链子掉了，骑不了","我想帮爷爷做点事"]
+      }
+    },
+    {
+      "id": "spring",
+      "name": "春节贴春联",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#fff4e6'/><rect x='110' y='40' width='180' height='200' fill='#c58b5a' stroke='#8a5a3a' stroke-width='6'/><rect x='140' y='70' width='120' height='170' fill='#8a5a3a'/><rect x='140' y='70' width='120' height='170' fill='#7a4a2a'/><circle cx='200' cy='176' r='40' fill='#e04a3a'/><text x='200' y='192' text-anchor='middle' font-size='42' fill='#ffd93d' font-family='serif'>福</text><rect x='92' y='60' width='14' height='160' fill='#e04a3a'/><g fill='#ffd93d'><rect x='96' y='72' width='6' height='8'/><rect x='96' y='92' width='6' height='8'/><rect x='96' y='112' width='6' height='8'/><rect x='96' y='132' width='6' height='8'/><rect x='96' y='152' width='6' height='8'/><rect x='96' y='172' width='6' height='8'/><rect x='96' y='192' width='6' height='8'/></g><rect x='294' y='60' width='14' height='160' fill='#e04a3a'/><g fill='#ffd93d'><rect x='298' y='72' width='6' height='8'/><rect x='298' y='92' width='6' height='8'/><rect x='298' y='112' width='6' height='8'/><rect x='298' y='132' width='6' height='8'/><rect x='298' y='152' width='6' height='8'/><rect x='298' y='172' width='6' height='8'/><rect x='298' y='192' width='6' height='8'/></g><line x1='180' y1='30' x2='220' y2='30' stroke='#e04a3a' stroke-width='3'/><circle cx='200' cy='46' r='16' fill='#e04a3a'/><circle cx='200' cy='46' r='11' fill='#ff8f6b'/><circle cx='140' cy='252' r='13' fill='#ffd9b3'/><path d='M127,250 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#333'/><rect x='130' y='266' width='20' height='28' rx='6' fill='#ff8f6b'/><line x1='150' y1='270' x2='176' y2='258' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><rect x='176' y='246' width='26' height='16' fill='#e04a3a' transform='rotate(-12 189 254)'/></svg>",
+      "hints": {
+        "time": ["大年三十上午","春节前一天"],
+        "place": ["家门口","老家的院子里"],
+        "people": ["我和爸爸","爷爷和我","全家人"],
+        "event": ["贴春联、贴福字","我把福字贴到了门上"],
+        "cause": ["过年了，要贴春联迎新年","爸爸说贴福字要把福气迎进门"]
+      }
+    },
+    {
+      "id": "library",
+      "name": "图书馆找书",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#f5efe2'/><rect x='30' y='30' width='150' height='190' fill='#b98b5a' stroke='#8a6242' stroke-width='4'/><g fill='#e05a5a'><rect x='42' y='46' width='14' height='36'/><rect x='60' y='50' width='12' height='32'/><rect x='76' y='44' width='16' height='38'/><rect x='96' y='52' width='12' height='30'/><rect x='112' y='46' width='14' height='36'/></g><g fill='#6bb8ff'><rect x='42' y='92' width='12' height='34'/><rect x='58' y='88' width='16' height='38'/><rect x='78' y='94' width='12' height='32'/><rect x='94' y='90' width='14' height='36'/><rect x='112' y='96' width='14' height='30'/></g><g fill='#ffd93d'><rect x='42' y='136' width='16' height='36'/><rect x='62' y='140' width='12' height='32'/><rect x='78' y='134' width='14' height='38'/><rect x='96' y='142' width='16' height='30'/></g><rect y='232' width='400' height='68' fill='#d8c3a0'/><rect x='230' y='160' width='130' height='16' rx='4' fill='#8a6242'/><rect x='240' y='176' width='10' height='54' fill='#6b4a2f'/><rect x='340' y='176' width='10' height='54' fill='#6b4a2f'/><circle cx='200' cy='128' r='13' fill='#ffd9b3'/><path d='M187,126 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#4a3b2a'/><rect x='190' y='142' width='20' height='28' rx='6' fill='#ff8f6b'/><line x1='210' y1='148' x2='232' y2='154' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><rect x='230' y='142' width='24' height='16' fill='#6bb8ff' transform='rotate(8 242 150)'/><circle cx='286' cy='134' r='12' fill='#ffd9b3'/><path d='M274,132 a12,12 0 0 1 24,0 l0,3 -24,0 z' fill='#333'/><rect x='276' y='148' width='20' height='28' rx='6' fill='#9e86c8'/><rect x='292' y='156' width='28' height='18' fill='#ffd93d' transform='rotate(-6 306 165)'/></svg>",
+      "hints": {
+        "time": ["星期六上午","放学以后","周末下午"],
+        "place": ["图书馆里","学校的阅览室"],
+        "people": ["我和妈妈","我的好朋友","图书管理员"],
+        "event": ["我们一起找一本讲恐龙的书","我踮起脚尖够书架上的书"],
+        "cause": ["我想借一本关于恐龙的书","老师说图书馆有新到的故事书"]
+      }
+    },
+    {
+      "id": "garden",
+      "name": "菜园摘菜",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'><rect width='400' height='300' fill='#d8f0ff'/><circle cx='342' cy='46' r='22' fill='#ffd93d'/><rect y='190' width='400' height='110' fill='#9bcf7c'/><rect y='196' width='400' height='14' fill='#8a6d3b' opacity='0.5'/><g stroke='#4f9a45' stroke-width='3' fill='none'><path d='M70,230 q4,-30 14,-46'/><path d='M130,238 q2,-28 -8,-44'/><path d='M190,230 q4,-26 12,-42'/></g><g fill='#e05a5a'><circle cx='86' cy='184' r='10'/><circle cx='100' cy='196' r='8'/><circle cx='122' cy='192' r='10'/><circle cx='138' cy='184' r='8'/><circle cx='202' cy='188' r='10'/></g><g fill='#4f9a45'><ellipse cx='86' cy='176' rx='8' ry='4'/><ellipse cx='122' cy='184' rx='8' ry='4'/><ellipse cx='202' cy='180' rx='8' ry='4'/></g><rect x='240' y='190' width='42' height='34' rx='4' fill='#c58b5a'/><path d='M240,196 q21,-26 42,0' fill='none' stroke='#a0714f' stroke-width='4'/><circle cx='190' cy='120' r='14' fill='#ffd9b3'/><path d='M176,118 a14,14 0 0 1 28,0 l0,3 -28,0 z' fill='#4a3b2a'/><circle cx='185' cy='122' r='1.8' fill='#333'/><circle cx='195' cy='122' r='1.8' fill='#333'/><path d='M185,129 q5,4 10,0' stroke='#c26' stroke-width='1.6' fill='none'/><rect x='180' y='136' width='22' height='30' rx='6' fill='#ffd93d'/><line x1='202' y1='146' x2='232' y2='166' stroke='#ffd9b3' stroke-width='5' stroke-linecap='round'/><circle cx='260' cy='142' r='13' fill='#ffd9b3'/><path d='M247,140 a13,13 0 0 1 26,0 l0,3 -26,0 z' fill='#bbb'/><rect x='250' y='158' width='20' height='28' rx='6' fill='#6bb8ff'/></svg>",
+      "hints": {
+        "time": ["星期天早晨","暑假里的一天","傍晚"],
+        "place": ["奶奶的菜园里","外婆家的小院"],
+        "people": ["我和奶奶","爷爷和我","妈妈和我"],
+        "event": ["我帮奶奶摘番茄","我们摘了满满一篮子菜"],
+        "cause": ["番茄红了，奶奶叫我去摘","我想帮奶奶准备晚饭"]
+      }
+    }
+  ],
+  "cards": [
+    {"k": "开头", "hint": "时间＋地点＋谁＋干什么", "starter": ""},
+    {"k": "起因", "hint": "为什么会发生这件事？", "starter": "因为"},
+    {"k": "怎么做", "hint": "加上动作：怎么跑、怎么拿、怎么擦", "starter": "只见"},
+    {"k": "说什么", "hint": "有人开口啦！记得用 ：“ ” 把说的话包起来", "starter": ""},
+    {"k": "结尾", "hint": "结果怎么样？大家心情怎么样？", "starter": ""}
+  ]
+}
